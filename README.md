@@ -150,7 +150,7 @@ Multimodal-Fake-News-Detection/
 ├── Final_Transformer.ipynb
 ├── README.md
 │
-└── dataset/
+└── data/
     ├── final_train.csv
     ├── final_validation.csv
     └── final_test.csv
