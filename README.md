@@ -147,18 +147,15 @@ This interface provides a way to test new news content rather than evaluating on
 ```text
 Multimodal-Fake-News-Detection/
 │
-├── Transformer_project.ipynb
+├── Final_Transformer.ipynb
 ├── README.md
 │
-├── dataset/
-│   ├── train/
-│   ├── validation/
-│   └── test/
-│
-└── results/
-    ├── evaluation_metrics/
-    └── model_outputs/
+└── dataset/
+    ├── final_train.csv
+    ├── final_validation.csv
+    └── final_test.csv
 ```
+
 
 *This is a suggested repository structure. Update it according to the files included in your GitHub repository.*
 
